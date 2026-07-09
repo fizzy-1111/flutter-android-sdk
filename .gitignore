@@ -1,0 +1,7 @@
+# Local toolchain binaries (do not commit — run setup-sdk.ps1)
+.sdk/
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db
